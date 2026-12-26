@@ -1,4 +1,4 @@
-# How To Check Django install : python -m django --version
+# How To Check Django install : Python -m django --version
 
 # Installing virtualenv : pip install virtualenv
 
